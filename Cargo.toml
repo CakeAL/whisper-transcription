@@ -5,3 +5,5 @@ edition = "2024"
 
 [dependencies]
 whisper-rs = "0.15.0"
+cpal = "0.16.0"
+hound = "3.5"

@@ -1,3 +1,5 @@
+mod record;
+
 use std::fs::File;
 use std::io::Read;
 use whisper_rs::{FullParams, SamplingStrategy, WhisperContext, WhisperContextParameters};
